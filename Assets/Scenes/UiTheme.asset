@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0b0dd573e8c5ff479e9fe9a2b4dbd74, type: 3}
+  m_Name: UiTheme
+  m_EditorClassIdentifier: 
+  background: {r: 0.08, g: 0.09, b: 0.12, a: 1}
+  panel: {r: 0.13, g: 0.15, b: 0.2, a: 1}
+  accent: {r: 0.95, g: 0.76, b: 0.2, a: 1}
+  textPrimary: {r: 1, g: 1, b: 1, a: 1}
+  textSecondary: {r: 1, g: 1, b: 1, a: 0.7}
+  headingFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  bodyFont: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  topBarBg: {fileID: 21300000, guid: 757b7375f3d853e4c9e5827849fff227, type: 3}
+  bannerBg: {fileID: 0}
+  buttonBg: {fileID: 21300000, guid: 557909e69baf3d14dbb54ac7aa405938, type: 3}
+  buttonIconPlay: {fileID: 0}
+  buttonIconArmies: {fileID: 0}
+  buttonIconDecks: {fileID: 0}
+  buttonIconShop: {fileID: 0}
+  buttonIconReplays: {fileID: 0}
