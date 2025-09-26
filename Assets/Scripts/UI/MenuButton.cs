@@ -14,8 +14,8 @@ public class MenuButton : MonoBehaviour
     void Reset()
     {
         if (!button) button = GetComponent<Button>();
-        if (!icon)   icon   = GetComponentInChildren<Image>(true);
-        if (!label)  label  = GetComponentInChildren<TMP_Text>(true);
+        if (!icon) icon = GetComponentInChildren<Image>(true);
+        if (!label) label = GetComponentInChildren<TMP_Text>(true);
     }
 
     public void Setup(Sprite s, string text, string badgeStr = null)
@@ -59,4 +59,19 @@ public class MenuButton : MonoBehaviour
             if (theme.headingFont) label.font = theme.headingFont;
         }
     }
+    public void ApplyThemeFromSpec(HomeSpec spec)
+{
+    var bg = GetComponent<Image>();
+    if (bg)
+    {
+        if (spec.buttonBg) { bg.sprite = spec.buttonBg; bg.type = Image.Type.Sliced; }
+        bg.color = spec.panel;
+    }
+    if (label)
+    {
+        label.color = spec.textPrimary;
+        if (spec.headingFont) label.font = spec.headingFont;
+    }
 }
+}
+

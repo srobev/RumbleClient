@@ -315,15 +315,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: Player
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 3003121663
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0.7}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -449,15 +449,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: Settings
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 3003121663
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0.7}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -524,6 +524,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 235480442}
   m_CullTransparentMesh: 1
+--- !u!1 &371410456 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 131061242372299470, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+  m_PrefabInstance: {fileID: 756462469}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &378747718
 GameObject:
   m_ObjectHideFlags: 0
@@ -574,7 +579,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.13, g: 0.15, b: 0.2, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -887,14 +892,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.13, g: 0.15, b: 0.2, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 757b7375f3d853e4c9e5827849fff227, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1004,14 +1009,78 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_TargetGraphic
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_NormalColor.b
+      value: 0.3018868
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_NormalColor.g
+      value: 0.3018868
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_NormalColor.r
+      value: 0.3018868
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_DisabledColor.b
+      value: 0.49056602
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_DisabledColor.g
+      value: 0.49056602
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_DisabledColor.r
+      value: 0.49056602
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_SelectedColor.b
+      value: 0.20803669
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_SelectedColor.g
+      value: 0.20803669
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_SelectedColor.r
+      value: 0.23584908
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_HighlightedColor.b
+      value: 0.6886792
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_HighlightedColor.g
+      value: 0.6886792
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419017832095965925, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Colors.m_HighlightedColor.r
+      value: 0.6886792
+      objectReference: {fileID: 0}
+    - target: {fileID: 2783120069267708702, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2844987182193355868, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
       propertyPath: m_text
       value: Play
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6469459023474630684, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      propertyPath: label
+      value: 
+      objectReference: {fileID: 114085248}
+    m_RemovedComponents:
+    - {fileID: 1949713068568996280, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 131061242372299470, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 756462472}
   m_SourcePrefab: {fileID: 100100000, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
 --- !u!224 &756462470 stripped
 RectTransform:
@@ -1023,12 +1092,32 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6469459023474630684, guid: e762bd813b9410a43b051b605ad7748f, type: 3}
   m_PrefabInstance: {fileID: 756462469}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 371410456}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2bd977540e1aea24eab1927b466ce1eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &756462472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371410456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8ea244cbf513e148913fea0972ac47b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.2047437, g: 0.22724415, b: 0.4056604, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  radius: 16
+  border: 0
+  borderColor: {r: 0.509434, g: 0.37684476, b: 0, a: 0.15}
+  segments: 12
 --- !u!1 &940524413
 GameObject:
   m_ObjectHideFlags: 0
@@ -1654,15 +1743,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Season 5 begins! \u2022 New mini: Footie Elite \u2022 Double gold weekend"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 3003121663
+  m_fontColor: {r: 1, g: 1, b: 1, a: 0.7}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

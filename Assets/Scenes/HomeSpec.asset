@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20c592efb919a5c4da34483927954dab, type: 3}
+  m_Name: HomeSpec
+  m_EditorClassIdentifier: 
+  background: {r: 0.08, g: 0.09, b: 0.12, a: 1}
+  panel: {r: 0.13, g: 0.15, b: 0.2, a: 1}
+  textPrimary: {r: 1, g: 1, b: 1, a: 1}
+  textSecondary: {r: 1, g: 1, b: 1, a: 0.7}
+  headingFont: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+  bodyFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  topBarBg: {fileID: 21300000, guid: 757b7375f3d853e4c9e5827849fff227, type: 3}
+  bannerSprite: {fileID: 0}
+  buttonBg: {fileID: 0}
+  topBarMinY: 0.9
+  topBarMaxY: 1
+  bannerMinY: 0.7
+  bannerMaxY: 0.88
+  menuSpacing: 16
+  menuSidePadding: 24
+  menu: []
+  newsLines: []

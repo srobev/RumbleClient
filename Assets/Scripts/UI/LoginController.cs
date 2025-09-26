@@ -57,7 +57,7 @@ public class LoginController : MonoBehaviour
                 return;
             }
 
-            var (ok, jwt, err) = await s.Api.LoginAsync(usernameInput.text, passwordInput.text);
+            var (ok, jwt, profile, err) = await s.Api.LoginAsync(usernameInput.text, passwordInput.text);
             if (!ok || string.IsNullOrEmpty(jwt))
             {
                 ShowError(string.IsNullOrEmpty(err) ? "Login failed" : err);
@@ -65,6 +65,8 @@ public class LoginController : MonoBehaviour
             }
 
             s.SetJwt(jwt);
+            if (profile != null)
+                s.SetProfile(profile);
             Debug.Log("[Login] Success. Loading Home...");
             SceneLoader.Load("Home");
         });

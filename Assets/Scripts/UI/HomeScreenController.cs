@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using System;
+
 
 [ExecuteAlways]  // 👈 runs in Editor too
 
@@ -33,6 +35,62 @@ public class HomeScreenController : MonoBehaviour
     [SerializeField] private bool useMockDataInEditor = true;
     [SerializeField] private HomeMockData mockData;
 
+
+    private Action<string> _wsHandler;
+
+    async void Start()
+    {
+        if (!Application.isPlaying)
+            return;
+
+        var session = NetworkSession.I;
+        if (session == null)
+        {
+            Debug.LogError("NetworkSession singleton missing");
+            return;
+        }
+
+        if (session.Profile != null)
+            Apply(session.Profile, null);
+
+        if (!string.IsNullOrEmpty(session.Jwt) && session.Profile == null)
+        {
+            try
+            {
+                var (ok, profile, err) = await session.Api.GetProfileAsync(session.Jwt);
+                if (ok && profile != null)
+                {
+                    session.SetProfile(profile);
+                    Apply(profile, null);
+                }
+                else
+                {
+                    if (!string.IsNullOrEmpty(err) && err.Contains("404"))
+                    {
+                        Debug.LogWarning("Profile not found for current session (HTTP 404)");
+                    }
+                    else
+                    {
+                        Debug.LogError($"Failed to load profile: {err}");
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.LogError($"Exception fetching profile: {ex.Message}");
+            }
+        }
+
+        if (!string.IsNullOrEmpty(session.Jwt) && session.Profile != null)
+        {
+            session.ConnectWsIfNeeded();
+            if (session.Ws != null && _wsHandler == null)
+            {
+                _wsHandler = OnWsMessage;
+                session.Ws.OnMessage += _wsHandler;
+            }
+        }
+    }
     void OnEnable()
     {
 #if UNITY_EDITOR
@@ -49,9 +107,46 @@ public class HomeScreenController : MonoBehaviour
 #endif
     }
     // ... your Awake/Start/OnWsMessage as before ...
+    private void OnDisable()
+    {
+        if (!Application.isPlaying)
+            return;
+
+        if (_wsHandler != null)
+        {
+            var session = NetworkSession.I;
+            if (session != null && session.Ws != null)
+                session.Ws.OnMessage -= _wsHandler;
+            _wsHandler = null;
+        }
+    }
+
+    private void OnWsMessage(string msg)
+    {
+        if (string.IsNullOrEmpty(msg))
+            return;
+
+        if (!PlayerProfile.TryParse(msg, out var profile, out var err))
+        {
+            var details = string.IsNullOrEmpty(err) ? "Unrecognized profile payload" : err;
+            Debug.LogWarning($"Failed to process WS message: {details}");
+            return;
+        }
+
+        var session = NetworkSession.I;
+        session?.SetProfile(profile);
+        Apply(profile, null);
+    }
+
 
     private void Apply(PlayerProfile p, string[] newsLines)
     {
+        if (p == null)
+        {
+            Debug.LogWarning("Attempted to apply null profile to home screen");
+            return;
+        }
+
         if (playerName) playerName.text = p.username;
 
         if (goldAnim) goldAnim.Set(p.gold);
