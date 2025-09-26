@@ -1,0 +1,302 @@
+﻿- .gitignore
+- Assets/App.unity
+- Assets/App.unity.meta
+- Assets/Art.meta
+- Assets/Art/Fonts.meta
+- Assets/Art/Fonts/Cinzel-Black.ttf
+- Assets/Art/Fonts/Cinzel-Black.ttf.meta
+- Assets/Art/Fonts/NotoSansSymbols2-Regular.ttf
+- Assets/Art/Fonts/NotoSansSymbols2-Regular.ttf.meta
+- Assets/Art/Fonts/SignikaNegative-SemiBold.ttf
+- Assets/Art/Fonts/SignikaNegative-SemiBold.ttf.meta
+- Assets/Art/UI.meta
+- Assets/Art/UI/Menu.meta
+- Assets/Art/UI/Menu/Icons.meta
+- Assets/Art/UI/Menu/Icons/aoe.png
+- Assets/Art/UI/Menu/Icons/aoe.png.meta
+- Assets/Art/UI/Menu/Icons/armored.png
+- Assets/Art/UI/Menu/Icons/armored.png.meta
+- Assets/Art/UI/Menu/Icons/attack_root.png
+- Assets/Art/UI/Menu/Icons/attack_root.png.meta
+- Assets/Art/UI/Menu/Icons/attack_stun.png
+- Assets/Art/UI/Menu/Icons/attack_stun.png.meta
+- Assets/Art/UI/Menu/Icons/bombard.png
+- Assets/Art/UI/Menu/Icons/bombard.png.meta
+- Assets/Art/UI/Menu/Icons/charge.png
+- Assets/Art/UI/Menu/Icons/charge.png.meta
+- Assets/Art/UI/Menu/Icons/common_core.png
+- Assets/Art/UI/Menu/Icons/common_core.png.meta
+- Assets/Art/UI/Menu/Icons/cycle.png
+- Assets/Art/UI/Menu/Icons/cycle.png.meta
+- Assets/Art/UI/Menu/Icons/detect.png
+- Assets/Art/UI/Menu/Icons/detect.png.meta
+- Assets/Art/UI/Menu/Icons/dust.png
+- Assets/Art/UI/Menu/Icons/dust.png.meta
+- Assets/Art/UI/Menu/Icons/elemental.png
+- Assets/Art/UI/Menu/Icons/elemental.png.meta
+- Assets/Art/UI/Menu/Icons/epic_core.png
+- Assets/Art/UI/Menu/Icons/epic_core.png.meta
+- Assets/Art/UI/Menu/Icons/fast.png
+- Assets/Art/UI/Menu/Icons/fast.png.meta
+- Assets/Art/UI/Menu/Icons/flying.png
+- Assets/Art/UI/Menu/Icons/flying.png.meta
+- Assets/Art/UI/Menu/Icons/frost.png
+- Assets/Art/UI/Menu/Icons/frost.png.meta
+- Assets/Art/UI/Menu/Icons/gold.png
+- Assets/Art/UI/Menu/Icons/gold.png.meta
+- Assets/Art/UI/Menu/Icons/healer.png
+- Assets/Art/UI/Menu/Icons/healer.png.meta
+- Assets/Art/UI/Menu/Icons/legendary_core.png
+- Assets/Art/UI/Menu/Icons/legendary_core.png.meta
+- Assets/Art/UI/Menu/Icons/melee.png
+- Assets/Art/UI/Menu/Icons/melee.png.meta
+- Assets/Art/UI/Menu/Icons/one_target.png
+- Assets/Art/UI/Menu/Icons/one_target.png.meta
+- Assets/Art/UI/Menu/Icons/poisonous.png
+- Assets/Art/UI/Menu/Icons/poisonous.png.meta
+- Assets/Art/UI/Menu/Icons/posession.png
+- Assets/Art/UI/Menu/Icons/posession.png.meta
+- Assets/Art/UI/Menu/Icons/ranged.png
+- Assets/Art/UI/Menu/Icons/ranged.png.meta
+- Assets/Art/UI/Menu/Icons/rare_core.png
+- Assets/Art/UI/Menu/Icons/rare_core.png.meta
+- Assets/Art/UI/Menu/Icons/resistant.png
+- Assets/Art/UI/Menu/Icons/resistant.png.meta
+- Assets/Art/UI/Menu/Icons/shards.png
+- Assets/Art/UI/Menu/Icons/shards.png.meta
+- Assets/Art/UI/Menu/Icons/siege.png
+- Assets/Art/UI/Menu/Icons/siege.png.meta
+- Assets/Art/UI/Menu/Icons/spell.png
+- Assets/Art/UI/Menu/Icons/spell.png.meta
+- Assets/Art/UI/Menu/Icons/squad.png
+- Assets/Art/UI/Menu/Icons/squad.png.meta
+- Assets/Art/UI/Menu/Icons/stealth.png
+- Assets/Art/UI/Menu/Icons/stealth.png.meta
+- Assets/Art/UI/Menu/Icons/summoner.png
+- Assets/Art/UI/Menu/Icons/summoner.png.meta
+- Assets/Art/UI/Menu/Icons/tank.png
+- Assets/Art/UI/Menu/Icons/tank.png.meta
+- Assets/Art/UI/Menu/Icons/unbound.png
+- Assets/Art/UI/Menu/Icons/unbound.png.meta
+- Assets/Art/UI/Menu/Icons/upgrade.png
+- Assets/Art/UI/Menu/Icons/upgrade.png.meta
+- Assets/Art/UI/Menu/bottom_bar_bg.png
+- Assets/Art/UI/Menu/bottom_bar_bg.png.meta
+- Assets/Art/UI/Menu/btn9_slim.png
+- Assets/Art/UI/Menu/btn9_slim.png.meta
+- Assets/Art/UI/Menu/btn9_slim_hover.png
+- Assets/Art/UI/Menu/btn9_slim_hover.png.meta
+- Assets/Art/UI/Menu/coin.png
+- Assets/Art/UI/Menu/coin.png.meta
+- Assets/Art/UI/Menu/coin_empty.png
+- Assets/Art/UI/Menu/coin_empty.png.meta
+- Assets/Art/UI/Menu/health_bar.png
+- Assets/Art/UI/Menu/health_bar.png.meta
+- Assets/Art/UI/Menu/login.png
+- Assets/Art/UI/Menu/login.png.meta
+- Assets/Art/UI/Menu/top_bar_bg.png
+- Assets/Art/UI/Menu/top_bar_bg.png.meta
+- Assets/Art/Units.meta
+- Assets/Art/maps.meta
+- Assets/Art/maps/353a0014-5ea2-450e-8c41-06b75f41b9e0.png
+- Assets/Art/maps/353a0014-5ea2-450e-8c41-06b75f41b9e0.png.meta
+- Assets/Art/maps/battle_arena.png
+- Assets/Art/maps/battle_arena.png.meta
+- Assets/Art/maps/colosseum.png
+- Assets/Art/maps/colosseum.png.meta
+- Assets/Art/maps/east_gate.jpg
+- Assets/Art/maps/east_gate.jpg.meta
+- Assets/Art/maps/east_gate.png
+- Assets/Art/maps/east_gate.png.meta
+- Assets/Art/maps/forest_glade.png
+- Assets/Art/maps/forest_glade.png.meta
+- Assets/Art/maps/friendly_duel.png
+- Assets/Art/maps/friendly_duel.png.meta
+- Assets/Art/maps/friendly_duel2.png
+- Assets/Art/maps/friendly_duel2.png.meta
+- Assets/Art/maps/map_upscaled_2250x1500.png
+- Assets/Art/maps/map_upscaled_2250x1500.png.meta
+- Assets/Art/maps/mid_bridge.jpg
+- Assets/Art/maps/mid_bridge.jpg.meta
+- Assets/Art/maps/mid_bridge.png
+- Assets/Art/maps/mid_bridge.png.meta
+- Assets/Art/maps/mid_bridge1.jpg
+- Assets/Art/maps/mid_bridge1.jpg.meta
+- Assets/Art/maps/mountain_pass.png
+- Assets/Art/maps/mountain_pass.png.meta
+- Assets/Art/maps/north_tower.png
+- Assets/Art/maps/north_tower.png.meta
+- Assets/Art/maps/rumble_world.png
+- Assets/Art/maps/rumble_world.png.meta
+- Assets/Art/maps/rumble_world1.webp
+- Assets/Art/maps/rumble_world1.webp.meta
+- Assets/Art/maps/rumble_world2.webp
+- Assets/Art/maps/rumble_world2.webp.meta
+- Assets/Art/maps/south_gate.png
+- Assets/Art/maps/south_gate.png.meta
+- Assets/Art/maps/south_gate_lanes.png
+- Assets/Art/maps/south_gate_lanes.png.meta
+- Assets/Art/maps/west_keep.png
+- Assets/Art/maps/west_keep.png.meta
+- Assets/Editor.meta
+- Assets/Editor/FixHomeLayout.cs
+- Assets/Editor/FixHomeLayout.cs.meta
+- Assets/Editor/HomeWizard.cs
+- Assets/Editor/HomeWizard.cs.meta
+- Assets/Editor/StarterGenerator.cs
+- Assets/Editor/StarterGenerator.cs.meta
+- Assets/Prefabs 1.meta
+- Assets/Prefabs.meta
+- Assets/Prefabs/MenuButton.prefab
+- Assets/Prefabs/MenuButton.prefab.meta
+- Assets/Scenes.meta
+- Assets/Scenes/App.unity
+- Assets/Scenes/App.unity.meta
+- Assets/Scenes/Home.unity
+- Assets/Scenes/Home.unity.meta
+- Assets/Scenes/HomeSpec.asset
+- Assets/Scenes/HomeSpec.asset.meta
+- Assets/Scenes/Login.unity
+- Assets/Scenes/Login.unity.meta
+- Assets/Scenes/UiTheme.asset
+- Assets/Scenes/UiTheme.asset.meta
+- Assets/Scripts.meta
+- Assets/Scripts/Net.meta
+- Assets/Scripts/Net/ApiClient.cs
+- Assets/Scripts/Net/ApiClient.cs.meta
+- Assets/Scripts/Net/NetworkSession.cs
+- Assets/Scripts/Net/NetworkSession.cs.meta
+- Assets/Scripts/Net/WsClient.cs
+- Assets/Scripts/Net/WsClient.cs.meta
+- Assets/Scripts/SO.meta
+- Assets/Scripts/SO/HomeMockData.cs
+- Assets/Scripts/SO/HomeMockData.cs.meta
+- Assets/Scripts/SO/HomeSpec.cs
+- Assets/Scripts/SO/HomeSpec.cs.meta
+- Assets/Scripts/SO/UiTheme.cs
+- Assets/Scripts/SO/UiTheme.cs.meta
+- Assets/Scripts/UI.meta
+- Assets/Scripts/UI/ApplyTheme.cs
+- Assets/Scripts/UI/ApplyTheme.cs.meta
+- Assets/Scripts/UI/AvatarLoader.cs
+- Assets/Scripts/UI/AvatarLoader.cs.meta
+- Assets/Scripts/UI/GoldCounterAnimator.cs
+- Assets/Scripts/UI/GoldCounterAnimator.cs.meta
+- Assets/Scripts/UI/HomeApplier.cs
+- Assets/Scripts/UI/HomeApplier.cs.meta
+- Assets/Scripts/UI/HomeScreenController.cs
+- Assets/Scripts/UI/HomeScreenController.cs.meta
+- Assets/Scripts/UI/LoginController.cs
+- Assets/Scripts/UI/LoginController.cs.meta
+- Assets/Scripts/UI/MenuButton.cs
+- Assets/Scripts/UI/MenuButton.cs.meta
+- Assets/Scripts/UI/NewsTicker.cs
+- Assets/Scripts/UI/NewsTicker.cs.meta
+- Assets/Scripts/UI/RoundedRectGraphic.cs
+- Assets/Scripts/UI/RoundedRectGraphic.cs.meta
+- Assets/Scripts/UI/SceneLoader.cs
+- Assets/Scripts/UI/SceneLoader.cs.meta
+- Assets/Scripts/UI/StyledButton.cs
+- Assets/Scripts/UI/StyledButton.cs.meta
+- Assets/Scripts/Utils.meta
+- Assets/Scripts/Utils/EnsureNetworkSession.cs
+- Assets/Scripts/Utils/EnsureNetworkSession.cs.meta
+- Assets/Scripts/Utils/GlobalEventSystem.cs
+- Assets/Scripts/Utils/GlobalEventSystem.cs.meta
+- Assets/TextMesh Pro.meta
+- Assets/TextMesh Pro/Documentation.meta
+- Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf
+- Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf.meta
+- Assets/TextMesh Pro/Fonts.meta
+- Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+- Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta
+- Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+- Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta
+- Assets/TextMesh Pro/Resources.meta
+- Assets/TextMesh Pro/Resources/Fonts & Materials.meta
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta
+- Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+- Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta
+- Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+- Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta
+- Assets/TextMesh Pro/Resources/Sprite Assets.meta
+- Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+- Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta
+- Assets/TextMesh Pro/Resources/Style Sheets.meta
+- Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+- Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta
+- Assets/TextMesh Pro/Resources/TMP Settings.asset
+- Assets/TextMesh Pro/Resources/TMP Settings.asset.meta
+- Assets/TextMesh Pro/Shaders.meta
+- Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+- Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+- Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+- Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+- Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta
+- Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+- Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta
+- Assets/TextMesh Pro/Shaders/TMPro.cginc
+- Assets/TextMesh Pro/Shaders/TMPro.cginc.meta
+- Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+- Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta
+- Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+- Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta
+- Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+- Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta
+- Assets/TextMesh Pro/Sprites.meta
+- Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+- Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta
+- Assets/TextMesh Pro/Sprites/EmojiOne.json
+- Assets/TextMesh Pro/Sprites/EmojiOne.json.meta
+- Assets/TextMesh Pro/Sprites/EmojiOne.png
+- Assets/TextMesh Pro/Sprites/EmojiOne.png.meta
+- Packages/manifest.json
+- Packages/packages-lock.json
+- ProjectSettings/AudioManager.asset
+- ProjectSettings/ClusterInputManager.asset
+- ProjectSettings/DynamicsManager.asset
+- ProjectSettings/EditorBuildSettings.asset
+- ProjectSettings/EditorSettings.asset
+- ProjectSettings/GraphicsSettings.asset
+- ProjectSettings/InputManager.asset
+- ProjectSettings/MemorySettings.asset
+- ProjectSettings/NavMeshAreas.asset
+- ProjectSettings/PackageManagerSettings.asset
+- ProjectSettings/Physics2DSettings.asset
+- ProjectSettings/PresetManager.asset
+- ProjectSettings/ProjectSettings.asset
+- ProjectSettings/ProjectVersion.txt
+- ProjectSettings/QualitySettings.asset
+- ProjectSettings/SceneTemplateSettings.json
+- ProjectSettings/TagManager.asset
+- ProjectSettings/TimeManager.asset
+- ProjectSettings/UnityConnectSettings.asset
+- ProjectSettings/VFXManager.asset
+- ProjectSettings/VersionControlSettings.asset
+- README.md
